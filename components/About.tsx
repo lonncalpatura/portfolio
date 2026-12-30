@@ -18,11 +18,10 @@ const About = () => {
           <span className="text-color">Lonn Doneill Calpatura</span>. I&#39;m
           passionate about tech and love bringing projects and ideas to life
           whether it&#39;s through <span className="text-color">AV</span>,{" "}
-          <span className="text-color">websites</span>, or{" "}
-          <span className="text-color">IT</span> (or just digital content that
-          just looks and feels good tbh). I enjoy solving problems and finding
-          the perfect balance between structure and spontaneity—because, hey,
-          life&#39;s more fun that way!
+          <span className="text-color">IT</span>, or{" "}
+          <span className="text-color">any digital content</span>. I enjoy
+          solving problems and finding the perfect balance between structure and
+          spontaneity, because life&#39;s more fun that way I guess!
         </p>
         <p>
           Over the years, I&#39;ve gained hands-on experience through

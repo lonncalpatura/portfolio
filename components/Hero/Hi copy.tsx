@@ -13,7 +13,7 @@ const hiText = "Hi!";
 const mynameisText = "I'm";
 /* const nameText = "LONN CALPATURA"; */
 const descriptionText =
-  "I'm a tech enthusiast with interests in AV production, front-end development, or just digital content that just looks and feels good.";
+  "I'm a tech enthusiast with interests in AV production, front-end development, or any digital content that just looks and feels good.";
 
 const typeDelay = 0.05;
 const typeDuration = 0.075;
