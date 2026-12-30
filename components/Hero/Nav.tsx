@@ -4,7 +4,7 @@ import { easeOut, motion } from "motion/react";
 
 const sections = [
   { section: "About", id: "about" },
-  { section: "Projects", id: "projects" },
+  { section: "Personal Projects", id: "projects" },
   // { section: "Experience", id: "experience" },
   // { section: "Education", id: "education" },
 ];

@@ -14,20 +14,20 @@ const About = () => {
               ɒnˈɪl
             </span>
           </span>
-          , but my real name is{" "}
+          , but my full name is{" "}
           <span className="text-color">Lonn Doneill Calpatura</span>. I&#39;m
-          passionate about tech and love projects that make a difference whether
-          it&#39;s <span className="text-color">AV</span>,{" "}
+          passionate about tech and love bringing projects and ideas to life
+          whether it&#39;s through <span className="text-color">AV</span>,{" "}
           <span className="text-color">websites</span>, or{" "}
-          <span className="text-color">IT systems</span>. I enjoy solving
-          problems, collaborating with others, and finding the perfect balance
-          between structure and spontaneity—because, hey, life&#39;s more fun
-          that way!
+          <span className="text-color">IT</span> (or just digital content that
+          just looks and feels good tbh). I enjoy solving problems and finding
+          the perfect balance between structure and spontaneity—because, hey,
+          life&#39;s more fun that way!
         </p>
         <p>
           Over the years, I&#39;ve gained hands-on experience through
-          volunteering and freelance work, growing from a team member into
-          leadership roles. These experiences have taught me the value of{" "}
+          volunteering and freelance work, growing in seniority to leadership
+          roles. These experiences have taught me the value of{" "}
           <span className="text-color">adaptabiility</span>,{" "}
           <span className="text-color">collaboration</span>, and{" "}
           <span className="text-color">curiosity</span>.
@@ -37,8 +37,8 @@ const About = () => {
           by playing <span className="text-color">volleyball</span> and{" "}
           <span className="text-color">badminton</span>. And of course, being in
           the tech world, I have a big love for{" "}
-          <span className="text-color">all things tech</span> and{" "}
-          <span className="text-color">gaming</span>!
+          <span className="text-color">all things tech</span> and stuff you can
+          get hands-on!
         </p>
       </div>
       {/* <Link
